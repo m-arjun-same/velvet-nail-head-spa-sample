@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Treatments — Velvet</title>
+<meta name="description" content="Velvet Nail & Head Spa treatments and booking, Norman OK."><meta property="og:title" content="Treatments — Velvet">
+<meta property="og:description" content="Velvet Nail & Head Spa treatments and booking, Norman OK."><meta property="og:type" content="website">
+<meta property="og:image" content="assets/2383.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--bg:#faf6ee;--panel:#f0ead9;--ink:#33402f;--line:#ddd5bf;--accent:#5f7355;--accent2:#4c5f44;--onaccent:#fdfaf2}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;min-height:100svh}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.1}
+a{color:inherit}img{display:block;max-width:100%}
+.bar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .name{font-family:Fraunces,Georgia,serif;font-size:1.12rem;text-decoration:none}
+.bar nav{display:flex;gap:14px;align-items:center}.bar .btn{white-space:nowrap}.bar .name{white-space:nowrap}.bar nav a{text-decoration:none;font-weight:600;font-size:.92rem}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);border:0;cursor:pointer;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;font-size:.95rem;font-family:inherit;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.bar .btn{padding:10px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 22px 72px}
+.kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;color:var(--accent2,var(--accent));margin-bottom:10px}
+h1{font-size:clamp(2.3rem,8vw,4rem);margin-bottom:12px}h2{font-size:clamp(1.7rem,5vw,2.5rem)}
+.sub{opacity:.78;max-width:620px}
+footer{padding:36px 22px;text-align:center;border-top:1px solid var(--line)}footer p{opacity:.72;font-size:.9rem}
+
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}
+.filter{padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600;font-family:inherit;color:var(--ink)}
+.filter.sel{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.cards{display:grid;gap:16px}
+.tcard{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--panel);min-height:250px;display:flex;align-items:flex-end;cursor:pointer}
+.tcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tcard:hover img{transform:scale(1.06)}
+.tcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,40,26,.05),rgba(30,40,26,.82))}
+.tcard .in{position:relative;z-index:2;color:#fdfaf2;padding:22px;width:100%}
+.tcard .cat{text-transform:uppercase;letter-spacing:.24em;font-size:.68rem;font-weight:700;opacity:.9}
+.tcard h3{font-size:1.65rem;margin:6px 0 4px}
+.tcard .desc{opacity:.92;font-size:.94rem;max-height:0;overflow:hidden;transition:max-height .45s}
+.tcard.open .desc{max-height:130px}
+.tcard .row2{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:12px}
+.tcard .price{font-family:Fraunces,Georgia,serif;font-size:1.5rem}
+.add{background:#fdfaf2;color:#33402f;border:0;border-radius:999px;padding:11px 20px;font-weight:700;cursor:pointer;font-family:inherit}
+.add.added{background:var(--accent);color:var(--onaccent)}
+.cartbar{z-index:40;margin-top:26px;background:var(--ink);color:var(--bg);border-radius:18px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 16px 36px rgba(0,0,0,.22)}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,1fr)}.tcard{min-height:300px}}
+@media(min-width:1020px){.cards{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header class="bar"><a class="name" href="index.html">Velvet</a>
+<nav><a href="treatments.html">Treatments</a><a class="btn" href="book.html">Book Now</a></nav></header>
+<div class="wrap"><div class="kicker">Treatments</div><h1>Choose your ritual</h1>
+<p class="sub">Tap any card to open it. Add treatments to your booking and your bill builds itself on the next page. Every price shown — nothing hidden.</p>
+<div class="filters"><button class="filter sel" data-f="All">All</button><button class="filter" data-f="Head Spa">Head Spa</button><button class="filter" data-f="Pedicures">Pedicures</button><button class="filter" data-f="Manicures">Manicures</button><button class="filter" data-f="Nails">Nails</button><button class="filter" data-f="Lashes & Brows">Lashes & Brows</button><button class="filter" data-f="Kids">Kids</button><button class="filter" data-f="Reflexology">Reflexology</button></div><div class="cards"><article class="tcard" data-cat="Head Spa" data-name="Regular Shampoo · 40 min" data-price="55">
+<img src="assets/2383.jpg" alt="Regular Shampoo · 40 min at Velvet" loading="lazy">
+<div class="in"><div class="cat">Head Spa</div><h3>Regular Shampoo · 40 min</h3><p class="desc">Hair wash treatment and a head massage to reset your day.</p>
+<div class="row2"><div class="price">$55</div>
+<button class="add" data-name="Regular Shampoo · 40 min">Add to booking</button></div></div></article><article class="tcard" data-cat="Head Spa" data-name="Relaxing Shampoo · 70 min" data-price="90">
+<img src="assets/unique-4-2.jpg" alt="Relaxing Shampoo · 70 min at Velvet" loading="lazy">
+<div class="in"><div class="cat">Head Spa</div><h3>Relaxing Shampoo · 70 min</h3><p class="desc">Scalp care, meridian head massage, mini facial and shoulder massage.</p>
+<div class="row2"><div class="price">$90</div>
+<button class="add" data-name="Relaxing Shampoo · 70 min">Add to booking</button></div></div></article><article class="tcard" data-cat="Head Spa" data-name="Super Relaxing & Facial · 90 min" data-price="130">
+<img src="assets/img_050.jpg" alt="Super Relaxing & Facial · 90 min at Velvet" loading="lazy">
+<div class="in"><div class="cat">Head Spa</div><h3>Super Relaxing & Facial · 90 min</h3><p class="desc">Special facial, jade roller and gua sha, arm and shoulder massage, mask.</p>
+<div class="row2"><div class="price">$130</div>
+<button class="add" data-name="Super Relaxing & Facial · 90 min">Add to booking</button></div></div></article><article class="tcard" data-cat="Head Spa" data-name="Luxury Head Spa · 120 min" data-price="180">
+<img src="assets/33561.jpg" alt="Luxury Head Spa · 120 min at Velvet" loading="lazy">
+<div class="in"><div class="cat">Head Spa</div><h3>Luxury Head Spa · 120 min</h3><p class="desc">The full ritual — facial, gua sha, special mask, extra time.</p>
+<div class="row2"><div class="price">$180</div>
+<button class="add" data-name="Luxury Head Spa · 120 min">Add to booking</button></div></div></article><article class="tcard" data-cat="Pedicures" data-name="Express Pedicure" data-price="30">
+<img src="assets/42192-1.jpg" alt="Express Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Pedicures</div><h3>Express Pedicure</h3><p class="desc">Soak, shaping, cuticle care, scrub, light massage, polish.</p>
+<div class="row2"><div class="price">$30</div>
+<button class="add" data-name="Express Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Pedicures" data-name="Deluxe Pedicure" data-price="40">
+<img src="assets/1413.jpg" alt="Deluxe Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Pedicures</div><h3>Deluxe Pedicure</h3><p class="desc">Express plus nourishing mask, hot towels, 10-minute massage.</p>
+<div class="row2"><div class="price">$40</div>
+<button class="add" data-name="Deluxe Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Pedicures" data-name="Floral Escape Pedicure" data-price="50">
+<img src="assets/2383.jpg" alt="Floral Escape Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Pedicures</div><h3>Floral Escape Pedicure</h3><p class="desc">Mask with hot towels and a 15-minute hot stone massage.</p>
+<div class="row2"><div class="price">$50</div>
+<button class="add" data-name="Floral Escape Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Pedicures" data-name="Heavenly Jelly Pedicure" data-price="70">
+<img src="assets/unique-4-2.jpg" alt="Heavenly Jelly Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Pedicures</div><h3>Heavenly Jelly Pedicure</h3><p class="desc">Jelly soak, paraffin wax, hot stone and 25-minute massage.</p>
+<div class="row2"><div class="price">$70</div>
+<button class="add" data-name="Heavenly Jelly Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Pedicures" data-name="Cleopatra 24K Gold Pedicure" data-price="80">
+<img src="assets/img_050.jpg" alt="Cleopatra 24K Gold Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Pedicures</div><h3>Cleopatra 24K Gold Pedicure</h3><p class="desc">30-minute hot stone massage, collagen steam, heated neck wrap.</p>
+<div class="row2"><div class="price">$80</div>
+<button class="add" data-name="Cleopatra 24K Gold Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Pedicures" data-name="Herbal Detox Pedicure" data-price="80">
+<img src="assets/33561.jpg" alt="Herbal Detox Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Pedicures</div><h3>Herbal Detox Pedicure</h3><p class="desc">Calming herbal soak, collagen steam, heated neck wrap.</p>
+<div class="row2"><div class="price">$80</div>
+<button class="add" data-name="Herbal Detox Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Manicures" data-name="Express Manicure" data-price="20">
+<img src="assets/42192-1.jpg" alt="Express Manicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Manicures</div><h3>Express Manicure</h3><p class="desc">Shaping, cuticle care, lotion massage, regular polish.</p>
+<div class="row2"><div class="price">$20</div>
+<button class="add" data-name="Express Manicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Manicures" data-name="Aroma Manicure" data-price="45">
+<img src="assets/1413.jpg" alt="Aroma Manicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Manicures</div><h3>Aroma Manicure</h3><p class="desc">Exfoliation, collagen gloves with steam, 15-minute massage.</p>
+<div class="row2"><div class="price">$45</div>
+<button class="add" data-name="Aroma Manicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Manicures" data-name="Gel Manicure with Color" data-price="35">
+<img src="assets/2383.jpg" alt="Gel Manicure with Color at Velvet" loading="lazy">
+<div class="in"><div class="cat">Manicures</div><h3>Gel Manicure with Color</h3><p class="desc">Long-wear gel colour, shaped and finished.</p>
+<div class="row2"><div class="price">$35</div>
+<button class="add" data-name="Gel Manicure with Color">Add to booking</button></div></div></article><article class="tcard" data-cat="Manicures" data-name="Aroma Gel Manicure" data-price="65">
+<img src="assets/unique-4-2.jpg" alt="Aroma Gel Manicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Manicures</div><h3>Aroma Gel Manicure</h3><p class="desc">Gel colour with exfoliation, collagen gloves and massage.</p>
+<div class="row2"><div class="price">$65</div>
+<button class="add" data-name="Aroma Gel Manicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Manicures" data-name="Organic Gel Manicure" data-price="65">
+<img src="assets/img_050.jpg" alt="Organic Gel Manicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Manicures</div><h3>Organic Gel Manicure</h3><p class="desc">Paraffin, hot towel mask, 20-minute neck and hand massage.</p>
+<div class="row2"><div class="price">$65</div>
+<button class="add" data-name="Organic Gel Manicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Nails" data-name="Solar Nail Full Set" data-price="50">
+<img src="assets/33561.jpg" alt="Solar Nail Full Set at Velvet" loading="lazy">
+<div class="in"><div class="cat">Nails</div><h3>Solar Nail Full Set</h3><p class="desc">Full set $50 · fill $40.</p>
+<div class="row2"><div class="price">$50</div>
+<button class="add" data-name="Solar Nail Full Set">Add to booking</button></div></div></article><article class="tcard" data-cat="Nails" data-name="Acrylic with Gel Full Set" data-price="50">
+<img src="assets/42192-1.jpg" alt="Acrylic with Gel Full Set at Velvet" loading="lazy">
+<div class="in"><div class="cat">Nails</div><h3>Acrylic with Gel Full Set</h3><p class="desc">Full set $50 · fill $40.</p>
+<div class="row2"><div class="price">$50</div>
+<button class="add" data-name="Acrylic with Gel Full Set">Add to booking</button></div></div></article><article class="tcard" data-cat="Nails" data-name="Gel-X Full Set" data-price="50">
+<img src="assets/1413.jpg" alt="Gel-X Full Set at Velvet" loading="lazy">
+<div class="in"><div class="cat">Nails</div><h3>Gel-X Full Set</h3><p class="desc">Lightweight extensions with a natural finish.</p>
+<div class="row2"><div class="price">$50</div>
+<button class="add" data-name="Gel-X Full Set">Add to booking</button></div></div></article><article class="tcard" data-cat="Nails" data-name="Organic Dipping" data-price="60">
+<img src="assets/2383.jpg" alt="Organic Dipping at Velvet" loading="lazy">
+<div class="in"><div class="cat">Nails</div><h3>Organic Dipping</h3><p class="desc">Dip colour with massage, paraffin and herbal neck wrap.</p>
+<div class="row2"><div class="price">$60</div>
+<button class="add" data-name="Organic Dipping">Add to booking</button></div></div></article><article class="tcard" data-cat="Lashes & Brows" data-name="Classic Lashes" data-price="120">
+<img src="assets/unique-4-2.jpg" alt="Classic Lashes at Velvet" loading="lazy">
+<div class="in"><div class="cat">Lashes & Brows</div><h3>Classic Lashes</h3><p class="desc">Natural, one-to-one lash extensions.</p>
+<div class="row2"><div class="price">$120</div>
+<button class="add" data-name="Classic Lashes">Add to booking</button></div></div></article><article class="tcard" data-cat="Lashes & Brows" data-name="Volume Lashes" data-price="150">
+<img src="assets/img_050.jpg" alt="Volume Lashes at Velvet" loading="lazy">
+<div class="in"><div class="cat">Lashes & Brows</div><h3>Volume Lashes</h3><p class="desc">Fuller, fluffier volume set.</p>
+<div class="row2"><div class="price">$150</div>
+<button class="add" data-name="Volume Lashes">Add to booking</button></div></div></article><article class="tcard" data-cat="Lashes & Brows" data-name="Lash Lifting & Tinting" data-price="55">
+<img src="assets/33561.jpg" alt="Lash Lifting & Tinting at Velvet" loading="lazy">
+<div class="in"><div class="cat">Lashes & Brows</div><h3>Lash Lifting & Tinting</h3><p class="desc">Lift, curl and tint your natural lashes.</p>
+<div class="row2"><div class="price">$55</div>
+<button class="add" data-name="Lash Lifting & Tinting">Add to booking</button></div></div></article><article class="tcard" data-cat="Kids" data-name="Kids Manicure & Pedicure" data-price="35">
+<img src="assets/42192-1.jpg" alt="Kids Manicure & Pedicure at Velvet" loading="lazy">
+<div class="in"><div class="cat">Kids</div><h3>Kids Manicure & Pedicure</h3><p class="desc">Scrub, lotion and polish for little guests.</p>
+<div class="row2"><div class="price">$35</div>
+<button class="add" data-name="Kids Manicure & Pedicure">Add to booking</button></div></div></article><article class="tcard" data-cat="Reflexology" data-name="Reflexology · 20 min" data-price="25">
+<img src="assets/1413.jpg" alt="Reflexology · 20 min at Velvet" loading="lazy">
+<div class="in"><div class="cat">Reflexology</div><h3>Reflexology · 20 min</h3><p class="desc">Melt away stress from tired hands and feet.</p>
+<div class="row2"><div class="price">$25</div>
+<button class="add" data-name="Reflexology · 20 min">Add to booking</button></div></div></article></div>
+<div class="cartbar"><div id="cartInfo">Tap a card to see details.</div>
+<a class="btn" href="book.html">Book Now →</a></div></div>
+<footer><div class="serif" style="font-size:1.4rem">Velvet</div><p>1226 W Lindsey St #108, Norman, OK 73069</p>
+<p><a href="https://www.instagram.com/velvetnailandheadspa.norman/">@velvetnailandheadspa.norman</a></p></footer>
+<script>
+const CART='velvet-cart';let cart={};try{cart=JSON.parse(localStorage.getItem(CART)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(CART,JSON.stringify(cart))}catch(e){}render()}
+function render(){const n=Object.values(cart).reduce((a,b)=>a+b,0);
+ const total=Object.entries(cart).reduce((a,[name,q])=>{const el=document.querySelector(`[data-name="${CSS.escape(name)}"]`);
+  return a+(el?+el.dataset.price*q:0)},0);
+ document.getElementById('cartInfo').textContent=n?`${n} treatment${n>1?'s':''} · $${total}`:'Tap a card to see details, add your ritual.';
+ document.querySelectorAll('.add').forEach(b=>{const q=cart[b.dataset.name]||0;
+  b.textContent=q?`Added ×${q} — add another`:'Add to booking';b.classList.toggle('added',!!q)})}
+document.querySelectorAll('.tcard').forEach(c=>c.addEventListener('click',e=>{
+ if(e.target.closest('.add'))return;c.classList.toggle('open')}));
+document.querySelectorAll('.add').forEach(b=>b.onclick=()=>{cart[b.dataset.name]=(cart[b.dataset.name]||0)+1;save()});
+document.querySelectorAll('.filter').forEach(f=>f.onclick=()=>{
+ document.querySelectorAll('.filter').forEach(x=>x.classList.remove('sel'));f.classList.add('sel');
+ document.querySelectorAll('.tcard').forEach(c=>c.style.display=
+  f.dataset.f==='All'||c.dataset.cat===f.dataset.f?'flex':'none')});
+render();
+</script></body></html>

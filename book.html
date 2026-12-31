@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Book your ritual — Velvet</title>
+<meta name="description" content="Velvet Nail & Head Spa treatments and booking, Norman OK."><meta property="og:title" content="Book your ritual — Velvet">
+<meta property="og:description" content="Velvet Nail & Head Spa treatments and booking, Norman OK."><meta property="og:type" content="website">
+<meta property="og:image" content="assets/2383.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--bg:#faf6ee;--panel:#f0ead9;--ink:#33402f;--line:#ddd5bf;--accent:#5f7355;--accent2:#4c5f44;--onaccent:#fdfaf2}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;min-height:100svh}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.1}
+a{color:inherit}img{display:block;max-width:100%}
+.bar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .name{font-family:Fraunces,Georgia,serif;font-size:1.12rem;text-decoration:none}
+.bar nav{display:flex;gap:14px;align-items:center}.bar .btn{white-space:nowrap}.bar .name{white-space:nowrap}.bar nav a{text-decoration:none;font-weight:600;font-size:.92rem}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);border:0;cursor:pointer;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;font-size:.95rem;font-family:inherit;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.bar .btn{padding:10px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 22px 72px}
+.kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;color:var(--accent2,var(--accent));margin-bottom:10px}
+h1{font-size:clamp(2.3rem,8vw,4rem);margin-bottom:12px}h2{font-size:clamp(1.7rem,5vw,2.5rem)}
+.sub{opacity:.78;max-width:620px}
+footer{padding:36px 22px;text-align:center;border-top:1px solid var(--line)}footer p{opacity:.72;font-size:.9rem}
+
+.grid{display:grid;gap:26px;margin-top:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card h2{margin-bottom:14px}
+.calhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.calhead button{background:var(--bg);border:1px solid var(--line);border-radius:999px;width:42px;height:42px;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+.dow,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.dow{font-size:.75rem;font-weight:700;letter-spacing:.08em;opacity:.6;margin-bottom:6px}
+.day{padding:11px 0;border-radius:12px;border:1px solid transparent;background:var(--bg);cursor:pointer;font-weight:600;font-family:inherit;color:var(--ink);font-size:.95rem}
+.day:disabled{opacity:.28;cursor:not-allowed}.day.sel{background:var(--accent);color:var(--onaccent)}
+.slots{display:flex;flex-wrap:wrap;gap:9px}
+.slot{padding:11px 17px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600;font-family:inherit;color:var(--ink)}
+.slot.sel{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.pick{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.pick .nm{font-weight:600}.pick .pr{opacity:.72;font-size:.9rem}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:36px;height:36px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:1.05rem;cursor:pointer;color:var(--ink)}
+.qty b{min-width:20px;text-align:center}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select{width:100%;padding:14px;border-radius:13px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.receiptwrap{overflow:hidden}
+.receipt{background:#fffdf6;color:#2b2118;border-radius:6px 6px 0 0;padding:26px 24px 34px;
+ font-family:ui-monospace,Menlo,monospace;font-size:.92rem;box-shadow:0 18px 40px rgba(0,0,0,.16);
+ transform:translateY(-105%);transition:transform 1.1s cubic-bezier(.2,.9,.25,1);position:relative}
+.receipt.printed{transform:translateY(0)}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;
+ background:linear-gradient(-45deg,transparent 8px,#fffdf6 0),linear-gradient(45deg,transparent 8px,#fffdf6 0);
+ background-size:16px 16px}
+.receipt h3{text-align:center;font-family:ui-monospace,monospace;letter-spacing:.14em;margin-bottom:4px}
+.receipt .c{text-align:center;opacity:.65}.receipt hr{border:0;border-top:1.5px dashed #cbbfa8;margin:14px 0}
+.rrow{display:flex;justify-content:space-between;gap:14px;padding:3px 0}
+.rtotal{display:flex;justify-content:space-between;font-weight:700;font-size:1.05rem}
+.printer{height:14px;border-radius:8px;background:linear-gradient(180deg,#3a332b,#171310);margin-bottom:-4px;position:relative;z-index:2}
+.confirm{margin-top:26px;display:grid;gap:11px}
+.msg{margin-top:14px;font-weight:600;color:var(--accent2,var(--accent));min-height:24px}
+@media(min-width:860px){.grid{grid-template-columns:1.15fr .85fr;align-items:start}.sticky{position:sticky;top:92px}}
+</style></head><body>
+<header class="bar"><a class="name" href="index.html">Velvet</a>
+<nav><a href="treatments.html">Treatments</a><a class="btn" href="book.html">Book Now</a></nav></header>
+<div class="wrap"><div class="kicker">Book now</div><h1>Book your ritual</h1>
+<p class="sub">Pick a date, a time and your treatments — your bill prints with the total before you confirm.</p>
+<div class="grid"><div>
+<div class="card"><h2>1 · Pick a date</h2>
+<div class="calhead"><button id="prevM" aria-label="Previous month">←</button>
+<div class="serif" id="calTitle" style="font-size:1.3rem"></div>
+<button id="nextM" aria-label="Next month">→</button></div>
+<div class="dow"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div>
+<div class="days" id="days"></div></div>
+<div class="card" style="margin-top:22px"><h2>2 · Pick a time</h2><div class="slots" id="slots"></div></div>
+<div class="card" id="picksCard" style="margin-top:22px"><h2>3 · Your treatments</h2><div id="picks"></div></div>
+<div class="card" style="margin-top:22px"><h2>4 · Your details</h2>
+<div id="guestsRow"><label for="guests">Guests</label>
+<select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+<label for="name">Name</label><input id="name" autocomplete="name" placeholder="Your name">
+<label for="phone">Phone</label><input id="phone" autocomplete="tel" placeholder="Your phone number">
+<p class="msg" id="msg"></p></div>
+</div>
+<div class="sticky"><div class="printer"></div><div class="receiptwrap">
+<div class="receipt" id="receipt"><h3>VELVET</h3>
+<div class="c">1226 W Lindsey St #108, Norman, OK 73069</div><hr>
+<div class="rrow"><span id="billWhen">Pick a date</span></div>
+<div class="rrow"><span id="billName"></span></div><hr>
+<div id="billLines"></div><hr>
+<div class="rtotal" id="billTotal"></div><hr>
+<div class="c" id="billRef">Your bill prints here</div>
+<div class="c">Grand Opening 9 January 2027</div></div></div>
+<div class="confirm"><a class="btn" id="confirmBtn" href="#" style="text-align:center">Confirm booking by email →</a>
+<a class="btn" href="https://lk.macmarketing.us/VelvetNailAndHeadSpa73072-Booking" style="text-align:center;background:transparent;color:var(--ink);border:1.5px solid var(--line)">Or use Velvet online booking</a></div></div>
+</div></div>
+<footer><div class="serif" style="font-size:1.4rem">Velvet</div><p>1226 W Lindsey St #108, Norman, OK 73069</p>
+<p><a href="https://www.instagram.com/velvetnailandheadspa.norman/">@velvetnailandheadspa.norman</a></p></footer>
+<script>
+const CFG={"short": "Velvet", "cartKey": "velvet-cart", "closed": [], "guests": false, "currency": "$", "decimals": 0, "items": [{"name": "Regular Shampoo \u00b7 40 min", "price": 55, "priceLabel": "$55"}, {"name": "Relaxing Shampoo \u00b7 70 min", "price": 90, "priceLabel": "$90"}, {"name": "Super Relaxing & Facial \u00b7 90 min", "price": 130, "priceLabel": "$130"}, {"name": "Luxury Head Spa \u00b7 120 min", "price": 180, "priceLabel": "$180"}, {"name": "Express Pedicure", "price": 30, "priceLabel": "$30"}, {"name": "Deluxe Pedicure", "price": 40, "priceLabel": "$40"}, {"name": "Floral Escape Pedicure", "price": 50, "priceLabel": "$50"}, {"name": "Heavenly Jelly Pedicure", "price": 70, "priceLabel": "$70"}, {"name": "Cleopatra 24K Gold Pedicure", "price": 80, "priceLabel": "$80"}, {"name": "Herbal Detox Pedicure", "price": 80, "priceLabel": "$80"}, {"name": "Express Manicure", "price": 20, "priceLabel": "$20"}, {"name": "Aroma Manicure", "price": 45, "priceLabel": "$45"}, {"name": "Gel Manicure with Color", "price": 35, "priceLabel": "$35"}, {"name": "Aroma Gel Manicure", "price": 65, "priceLabel": "$65"}, {"name": "Organic Gel Manicure", "price": 65, "priceLabel": "$65"}, {"name": "Solar Nail Full Set", "price": 50, "priceLabel": "$50"}, {"name": "Acrylic with Gel Full Set", "price": 50, "priceLabel": "$50"}, {"name": "Gel-X Full Set", "price": 50, "priceLabel": "$50"}, {"name": "Organic Dipping", "price": 60, "priceLabel": "$60"}, {"name": "Classic Lashes", "price": 120, "priceLabel": "$120"}, {"name": "Volume Lashes", "price": 150, "priceLabel": "$150"}, {"name": "Lash Lifting & Tinting", "price": 55, "priceLabel": "$55"}, {"name": "Kids Manicure & Pedicure", "price": 35, "priceLabel": "$35"}, {"name": "Reflexology \u00b7 20 min", "price": 25, "priceLabel": "$25"}], "slots": ["9:30 AM", "10:30 AM", "11:30 AM", "12:30 PM", "1:30 PM", "2:30 PM", "3:30 PM", "4:30 PM", "5:30 PM", "6:30 PM"], "slotsByDay": {"6": ["11:30 AM", "12:30 PM", "1:30 PM", "2:30 PM", "3:30 PM", "4:30 PM"]}, "emptyBill": "No treatments yet", "totalLabel": "Total", "refPrefix": "VEL", "confirmSubject": "Booking \u2014 Velvet Nail & Head Spa", "confirmHref": "mailto:ngo2@cox.net?subject=Booking%20{ref}&body={body}"};
+const state={date:null,time:null,items:{},guests:2};
+try{const cart=JSON.parse(localStorage.getItem(CFG.cartKey)||'{}');state.items=cart}catch(e){}
+let view=new Date();view.setDate(1);
+const $=id=>document.getElementById(id);
+const fmtD=d=>d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+function renderCal(){const y=view.getFullYear(),m=view.getMonth();
+ $('calTitle').textContent=view.toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+ const first=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate(),today=new Date();today.setHours(0,0,0,0);
+ let h='';for(let i=0;i<first;i++)h+='<span></span>';
+ for(let d=1;d<=days;d++){const dt=new Date(y,m,d),wd=(dt.getDay()+6)%7;
+  const dis=dt<today||CFG.closed.includes(wd);
+  const sel=state.date&&dt.getTime()===state.date.getTime();
+  h+=`<button class="day${sel?' sel':''}" ${dis?'disabled':''} data-d="${y}-${m}-${d}">${d}</button>`}
+ $('days').innerHTML=h;
+ document.querySelectorAll('.day[data-d]').forEach(b=>b.onclick=()=>{const[a,bb,c]=b.dataset.d.split('-').map(Number);
+  state.date=new Date(a,bb,c);state.time=null;renderCal();renderSlots();renderBill()})}
+$('prevM').onclick=()=>{view.setMonth(view.getMonth()-1);renderCal()};
+$('nextM').onclick=()=>{view.setMonth(view.getMonth()+1);renderCal()};
+function slotsFor(){if(!state.date)return CFG.slots;const wd=(state.date.getDay()+6)%7;
+ return (CFG.slotsByDay&&CFG.slotsByDay[wd])||CFG.slots}
+function renderSlots(){const s=slotsFor();
+ $('slots').innerHTML=s.map(t=>`<button class="slot${state.time===t?' sel':''}" data-t="${t}">${t}</button>`).join('')
+  ||'<p class="sub">Closed on this day.</p>';
+ document.querySelectorAll('.slot').forEach(b=>b.onclick=()=>{state.time=b.dataset.t;renderSlots();renderBill()})}
+function renderPicks(){if(!CFG.items.length){$('picksCard').style.display='none';return}
+ $('picks').innerHTML=CFG.items.map((it,i)=>{const q=state.items[it.name]||0;
+  return `<div class="pick"><div><div class="nm">${it.name}</div><div class="pr">${it.priceLabel}</div></div>
+  <div class="qty"><button data-i="${i}" data-d="-1" aria-label="Remove">−</button><b>${q}</b>
+  <button data-i="${i}" data-d="1" aria-label="Add">+</button></div></div>`}).join('');
+ document.querySelectorAll('.qty button').forEach(b=>b.onclick=()=>{const it=CFG.items[+b.dataset.i];
+  state.items[it.name]=Math.max(0,(state.items[it.name]||0)+ +b.dataset.d);
+  if(!state.items[it.name])delete state.items[it.name];
+  try{localStorage.setItem(CFG.cartKey,JSON.stringify(state.items))}catch(e){}
+  renderPicks();renderBill()})}
+function money(n){return CFG.currency+n.toFixed(CFG.decimals)}
+function renderBill(){const lines=[];let total=0,hasPrice=false;
+ for(const it of CFG.items){const q=state.items[it.name]||0;if(!q)continue;
+  if(it.price!=null){total+=it.price*q;hasPrice=true;lines.push([`${q} × ${it.name}`,money(it.price*q)])}
+  else lines.push([`${q} × ${it.name}`,CFG.currency+' —'])}
+ if(CFG.guests)lines.unshift(['Guests',String(state.guests)]);
+ $('billLines').innerHTML=lines.length?lines.map(l=>`<div class="rrow"><span>${l[0]}</span><span>${l[1]}</span></div>`).join('')
+  :'<div class="rrow"><span>'+CFG.emptyBill+'</span><span></span></div>';
+ $('billTotal').innerHTML=hasPrice?`<span>Total</span><span>${money(total)}</span>`
+  :`<span>${CFG.totalLabel}</span><span>${CFG.currency} —</span>`;
+ $('billWhen').textContent=(state.date?fmtD(state.date):'Pick a date')+(state.time?' · '+state.time:'');
+ const name=$('name').value.trim();
+ $('billName').textContent=name?('For: '+name):'';
+ const ready=state.date&&state.time&&name&&(!CFG.items.length||Object.keys(state.items).length||CFG.guests);
+ $('confirmBtn').disabled=!ready;
+ $('msg').textContent=ready?'Your bill is ready — confirm below.':
+  (!state.date?'Pick a date to start your bill.':!state.time?'Now pick a time.':!name?'Add your name to print the bill.':'Add at least one item.')}
+['name','phone'].forEach(id=>$(id).addEventListener('input',renderBill));
+if(CFG.guests){$('guests').addEventListener('change',e=>{state.guests=+e.target.value;renderBill()})}
+else $('guestsRow').style.display='none';
+$('confirmBtn').onclick=()=>{const ref=CFG.refPrefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+ $('billRef').textContent='Ref: '+ref;
+ const lines=Object.entries(state.items).map(([n,q])=>q+' x '+n).join(', ');
+ const body=encodeURIComponent(`${CFG.confirmSubject}\n\nName: ${$('name').value}\nPhone: ${$('phone').value}\nDate: ${fmtD(state.date)}\nTime: ${state.time}\n${CFG.guests?'Guests: '+state.guests+'\n':''}${lines?'Items: '+lines+'\n':''}Ref: ${ref}`);
+ $('confirmBtn').href=CFG.confirmHref.replace('{body}',body).replace('{ref}',ref);
+ $('msg').textContent='Bill printed. Tap confirm to send it to '+CFG.short+'.'};
+renderCal();renderSlots();renderPicks();renderBill();
+requestAnimationFrame(()=>setTimeout(()=>$('receipt').classList.add('printed'),250));
+</script></body></html>
